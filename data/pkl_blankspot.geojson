@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "pkl_blankspot",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"id":9,"Nama_Kawas":"Saptorenggo","Jumlah_PKL":40,"Status":"Blank Spot"},"geometry":{"type":"Point","coordinates":[112.687937513885586,-7.94899294945563]}},
+{"type":"Feature","properties":{"id":10,"Nama_Kawas":"Karang Tengah","Jumlah_PKL":60,"Status":"Blank Spot"},"geometry":{"type":"Point","coordinates":[112.571545424962537,-7.956239053368406]}},
+{"type":"Feature","properties":{"id":11,"Nama_Kawas":"Graha Dewata Estate","Jumlah_PKL":35,"Status":"Blank Spot"},"geometry":{"type":"Point","coordinates":[112.575814799027441,-7.938132078821381]}},
+{"type":"Feature","properties":{"id":12,"Nama_Kawas":"Dawuhan","Jumlah_PKL":45,"Status":"Blank Spot"},"geometry":{"type":"Point","coordinates":[112.589354567987343,-7.911643650478637]}}
+]
+}
