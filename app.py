@@ -45,7 +45,7 @@ df_pasar, df_buffer, df_terlayani, df_blankspot, df_rekomendasi = load_spatial_d
 # 3. KARTOGRAFI & STYLING MAP (FOLIUM)
 # ==========================================
 # Inisialisasi peta dasar (CartoDB Positron)
-m = folium.Map(location=[-7.9797, 112.6304], zoom_start=13, tiles="CartoDB positron")
+m = folium.Map(location=[-7.9797, 112.6304], zoom_start=13, tiles="OpenStreetMap")
 
 # --- a. Buffer 3 KM: Poligon Transparan Biru Muda (Aman Pakai GeoJson karena Poligon) ---
 folium.GeoJson(
